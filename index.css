@@ -21,21 +21,33 @@ div {
 }
 
 #div2 {
+    position: absolute;
     background-color: blue;
+    bottom: 0px;
+    right: 50px;
+    
     
 }
 
 #div3 {
     background-color: orange;
+    position:relative;
+    left: 20px;
+    bottom: 20px;
     
 }
 
 #div4 {
     background-color: green;
-    
+    position: fixed;
+    top: 0px;
+    right: 0px; 
 }
 
 #div5 {
     background-color: purple;
+    position: sticky;
+    top: 100px;
+    left: 400px;
     
 }
